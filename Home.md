@@ -17,6 +17,8 @@ $ brew upgrade python
 $ python -V
 $ pip -V
 $ pip install jupyter
+$ pip install numpy matplotlib pandas seaborn bs4
+
 ```
 ## Useful Commands
 ### Git

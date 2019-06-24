@@ -7,20 +7,19 @@ Project X is an open source project that builds a web application and mobile app
 TODO
 
 ## Develop Environment on Mac
-#### Git
+#### Install Git
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 #### Install Visual Studio Code
 https://code.visualstudio.com/
 
-#### Python
+#### Install Python
 ```bash
 $ brew install python
 $ brew upgrade python
 $ python -V
 $ pip -V
 $ pip install jupyter
-
 ```
 ## Useful Commands
 ### Git

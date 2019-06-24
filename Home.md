@@ -34,3 +34,5 @@ TODO
 
 ## Project Architecture
 TODO
+
+## Data Schema

@@ -38,6 +38,7 @@ TODO
 TODO
 
 ## Data Schema
+TODO
 
 ## Data Source
 * http://www.pacswim.org/swim-meet-times/standards

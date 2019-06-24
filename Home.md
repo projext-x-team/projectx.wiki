@@ -45,3 +45,5 @@ TODO
 * https://www.collegeswimming.com/
 * https://www1.nyc.gov/site/tlc/about/tlc-trip-record-data.page
 * https://www.swimmingrank.com/cal/index.html
+* https://www.usaswimming.org/Home/times/individual-times-search
+

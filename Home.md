@@ -4,10 +4,24 @@
 Project X is an open source project that builds a web application and mobile application. The applications are used by swimmers to follow their favorite swimmers, to see their results, and to compare the results.
 
 ## Project Architecture
- 
+TODO
+
 ## Develop Environment on Mac
 #### Git
+https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
+
+#### Install Visual Studio Code
+https://code.visualstudio.com/
+
 #### Python
+```bash
+$ brew install python
+$ brew upgrade python
+$ python -V
+$ pip -V
+$ pip install jupyter
+
+```
 ## Useful Commands
 ### Git
 ```bash
@@ -18,4 +32,6 @@ $ git add .
 $ git commit -m "message"
 $ git push
 ```
+
 ## Production Environment on AWS
+TODO

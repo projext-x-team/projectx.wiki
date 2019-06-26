@@ -29,6 +29,7 @@ $ git add newFile
 $ git add . 
 $ git commit -m "message"
 $ git push
+$ git pull
 ```
 
 ## Production Environment on AWS

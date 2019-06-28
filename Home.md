@@ -8,7 +8,10 @@ Project X is an open source project that builds a web application and mobile app
 https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 
 #### Install Visual Studio Code
+```
 https://code.visualstudio.com/
+install python extension
+```
 
 #### Install Python
 ```bash

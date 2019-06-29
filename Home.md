@@ -10,6 +10,7 @@ https://git-scm.com/book/en/v2/Getting-Started-Installing-Git
 #### Install Visual Studio Code
 ```
 https://code.visualstudio.com/
+https://code.visualstudio.com/docs/python/environments
 install python extension
 ```
 

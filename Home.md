@@ -22,6 +22,7 @@ $ python -V
 $ pip -V
 $ pip install jupyter
 $ pip install numpy matplotlib pandas seaborn bs4
+$ pip install Flask sqlite3 sqlalchemy flask-sqlalchemy
 
 ```
 ## Useful Commands
